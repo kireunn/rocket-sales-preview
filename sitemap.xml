@@ -1,213 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en"/>
+    <loc>http://localhost:3000/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en"/>
+    <loc>http://localhost:3000/en</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services"/>
+    <loc>http://localhost:3000/services</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services"/>
+    <loc>http://localhost:3000/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases"/>
+    <loc>http://localhost:3000/cases</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases"/>
+    <loc>http://localhost:3000/en/cases</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/about</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/about"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/about"/>
+    <loc>http://localhost:3000/about</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/about"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/about</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/about"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/about"/>
+    <loc>http://localhost:3000/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/about"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/contact</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/contact"/>
+    <loc>http://localhost:3000/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/contact"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/contact"/>
+    <loc>http://localhost:3000/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/contact"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/privacy"/>
+    <loc>http://localhost:3000/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/privacy"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/privacy"/>
+    <loc>http://localhost:3000/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/privacy"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/crm-implementation</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/crm-implementation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/crm-implementation"/>
+    <loc>http://localhost:3000/services/crm-implementation</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/crm-implementation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/crm-implementation"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/crm-implementation</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/crm-implementation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/crm-implementation"/>
+    <loc>http://localhost:3000/en/services/crm-implementation</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/crm-implementation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/crm-implementation"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/custom-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/custom-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/custom-crm"/>
+    <loc>http://localhost:3000/services/custom-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/custom-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/custom-crm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/custom-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/custom-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/custom-crm"/>
+    <loc>http://localhost:3000/en/services/custom-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/custom-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/custom-crm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/mobile-app</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/mobile-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/mobile-app"/>
+    <loc>http://localhost:3000/services/mobile-app</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/mobile-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/mobile-app"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/mobile-app</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/mobile-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/mobile-app"/>
+    <loc>http://localhost:3000/en/services/mobile-app</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/mobile-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/mobile-app"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/landing</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/landing"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/landing"/>
+    <loc>http://localhost:3000/services/landing</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/landing"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/landing</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/landing"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/landing"/>
+    <loc>http://localhost:3000/en/services/landing</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/landing"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/sales-website</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/sales-website"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/sales-website"/>
+    <loc>http://localhost:3000/services/sales-website</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/sales-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/sales-website"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/sales-website</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/sales-website"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/sales-website"/>
+    <loc>http://localhost:3000/en/services/sales-website</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/sales-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/sales-website"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/services/integrations</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/integrations"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/integrations"/>
+    <loc>http://localhost:3000/services/integrations</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/integrations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/integrations"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/services/integrations</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/services/integrations"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/services/integrations"/>
+    <loc>http://localhost:3000/en/services/integrations</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/services/integrations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/services/integrations"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/electronics-retail-bitrix24</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/electronics-retail-bitrix24"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/electronics-retail-bitrix24"/>
+    <loc>http://localhost:3000/cases/electronics-retail-bitrix24</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/electronics-retail-bitrix24"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/electronics-retail-bitrix24"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/electronics-retail-bitrix24</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/electronics-retail-bitrix24"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/electronics-retail-bitrix24"/>
+    <loc>http://localhost:3000/en/cases/electronics-retail-bitrix24</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/electronics-retail-bitrix24"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/electronics-retail-bitrix24"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/language-school-amocrm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/language-school-amocrm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/language-school-amocrm"/>
+    <loc>http://localhost:3000/cases/language-school-amocrm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/language-school-amocrm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/language-school-amocrm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/language-school-amocrm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/language-school-amocrm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/language-school-amocrm"/>
+    <loc>http://localhost:3000/en/cases/language-school-amocrm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/language-school-amocrm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/language-school-amocrm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/equipment-rental-custom-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/equipment-rental-custom-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/equipment-rental-custom-crm"/>
+    <loc>http://localhost:3000/cases/equipment-rental-custom-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/equipment-rental-custom-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/equipment-rental-custom-crm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/equipment-rental-custom-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/equipment-rental-custom-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/equipment-rental-custom-crm"/>
+    <loc>http://localhost:3000/en/cases/equipment-rental-custom-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/equipment-rental-custom-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/equipment-rental-custom-crm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/furniture-factory-integration</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/furniture-factory-integration"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/furniture-factory-integration"/>
+    <loc>http://localhost:3000/cases/furniture-factory-integration</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/furniture-factory-integration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/furniture-factory-integration"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/furniture-factory-integration</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/furniture-factory-integration"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/furniture-factory-integration"/>
+    <loc>http://localhost:3000/en/cases/furniture-factory-integration</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/furniture-factory-integration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/furniture-factory-integration"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/marketplace-seller-moysklad</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/marketplace-seller-moysklad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/marketplace-seller-moysklad"/>
+    <loc>http://localhost:3000/cases/marketplace-seller-moysklad</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/marketplace-seller-moysklad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/marketplace-seller-moysklad"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/marketplace-seller-moysklad</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/marketplace-seller-moysklad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/marketplace-seller-moysklad"/>
+    <loc>http://localhost:3000/en/cases/marketplace-seller-moysklad</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/marketplace-seller-moysklad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/marketplace-seller-moysklad"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/fitness-loyalty-app</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/fitness-loyalty-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/fitness-loyalty-app"/>
+    <loc>http://localhost:3000/cases/fitness-loyalty-app</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/fitness-loyalty-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/fitness-loyalty-app"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/fitness-loyalty-app</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/fitness-loyalty-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/fitness-loyalty-app"/>
+    <loc>http://localhost:3000/en/cases/fitness-loyalty-app</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/fitness-loyalty-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/fitness-loyalty-app"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/accounting-firm-website</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/accounting-firm-website"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/accounting-firm-website"/>
+    <loc>http://localhost:3000/cases/accounting-firm-website</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/accounting-firm-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/accounting-firm-website"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/accounting-firm-website</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/accounting-firm-website"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/accounting-firm-website"/>
+    <loc>http://localhost:3000/en/cases/accounting-firm-website</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/accounting-firm-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/accounting-firm-website"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/kindergarten-landing</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/kindergarten-landing"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/kindergarten-landing"/>
+    <loc>http://localhost:3000/cases/kindergarten-landing</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/kindergarten-landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/kindergarten-landing"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/kindergarten-landing</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/kindergarten-landing"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/kindergarten-landing"/>
+    <loc>http://localhost:3000/en/cases/kindergarten-landing</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/kindergarten-landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/kindergarten-landing"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/cases/fulfillment-warehouse-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/fulfillment-warehouse-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/fulfillment-warehouse-crm"/>
+    <loc>http://localhost:3000/cases/fulfillment-warehouse-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/fulfillment-warehouse-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/fulfillment-warehouse-crm"/>
   </url>
   <url>
-    <loc>https://kireunn.github.io/rocket-sales-preview/en/cases/fulfillment-warehouse-crm</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kireunn.github.io/rocket-sales-preview/cases/fulfillment-warehouse-crm"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kireunn.github.io/rocket-sales-preview/en/cases/fulfillment-warehouse-crm"/>
+    <loc>http://localhost:3000/en/cases/fulfillment-warehouse-crm</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost:3000/cases/fulfillment-warehouse-crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/cases/fulfillment-warehouse-crm"/>
   </url>
 </urlset>
