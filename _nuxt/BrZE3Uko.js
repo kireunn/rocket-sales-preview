@@ -1,1 +1,0 @@
-import{L as o}from"./BrESZ0uK.js";import{a1 as c,m as u,as as r,a as n}from"./8UDX85gW.js";const p=()=>{const e=c(),t=u(),s=r();return n(()=>{const a=s(e);return a==="index"||a==="contact"?{hash:`#${o}`}:t("/contact")})};export{p as u};
