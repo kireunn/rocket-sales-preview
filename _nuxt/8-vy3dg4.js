@@ -1,0 +1,1 @@
+const e=[{id:1,name:{ru:"Эрик Стыбаев",en:"Erik Stybaev"},initials:{ru:"ЭС",en:"ES"},accent:"blue",sortOrder:1},{id:2,name:{ru:"Альбек Ниязалиев",en:"Albek Niyazaliev"},initials:{ru:"АН",en:"AN"},accent:"blue",sortOrder:2},{id:3,name:{ru:"Нурсултан",en:"Nursultan"},initials:{ru:"Н",en:"N"},accent:"blue",sortOrder:3}];export{e as default};
