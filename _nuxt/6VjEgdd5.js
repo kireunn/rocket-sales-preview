@@ -1,0 +1,1 @@
+import{L as o}from"./CXfzWmPA.js";import{Y as c,s as u,aq as r,a as n}from"./BVh-SOPT.js";const p=()=>{const t=c(),a=u(),s=r();return n(()=>{const e=s(t);return e==="index"||e==="contact"?{hash:`#${o}`}:a("/contact")})};export{p as u};
